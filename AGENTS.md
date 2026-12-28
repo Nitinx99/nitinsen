@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- All portfolio copy, links and image references live in `src/lib/content.ts`; section components only render it. Why: one place to edit content.
+- Images are Lovable CDN asset pointers in `src/assets/*.asset.json`, imported where used. Why: keeps binaries out of the repo.
