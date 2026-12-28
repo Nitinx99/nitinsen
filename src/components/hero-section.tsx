@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { GraduationCap, MapPin, Sparkles } from "lucide-react";
 import { portfolioContent } from "@/lib/content";
-import portrait from "@/assets/nitin-portrait.jpg.asset.json";
+import portrait from "@/assets/nitin-fila-portrait.jpg.asset.json";
 import { SocialIconLinks } from "@/components/social-links";
 
 const SPARKLES = [
@@ -187,7 +187,7 @@ export function HeroSection() {
           </div>
 
           <div className="group/monogram animate-rise relative" style={{ animationDelay: "240ms" }}>
-            <div className="relative h-72 w-72 md:h-[24rem] md:w-[24rem]">
+            <div className="relative h-96 w-72 md:h-[30rem] md:w-[22rem]">
               <div
                 aria-hidden="true"
                 className="absolute inset-0 rotate-3 rounded-[2.5rem] border-4 border-foreground bg-primary shadow-brutal transition-transform duration-500 group-hover/monogram:scale-105"
@@ -200,6 +200,8 @@ export function HeroSection() {
                 <img
                   src={portrait.url}
                   alt={`Portrait of ${hero.name}`}
+                  width={852}
+                  height={1566}
                   fetchPriority="high"
                   decoding="async"
                   className="absolute inset-0 h-full w-full object-cover object-top"
