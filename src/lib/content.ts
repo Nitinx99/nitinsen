@@ -19,6 +19,7 @@ export const portfolioContent = {
     name: "Nitin Singh",
     headline: "Final-Year BE Information Technology Student",
     title: "Aspiring AI & Data Science Developer",
+    roles: ["Data Science", "AI/ML Developer", "Generative AI"],
     tagline: "Learning in public, building with purpose.",
     description:
       "I'm a final-year IT engineering student at Gujarat Technological University who spends most of his time exploring artificial intelligence, machine learning, data science and generative AI — and turning what I learn into practical, real-world applications.",

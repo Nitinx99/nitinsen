@@ -49,7 +49,7 @@ export function HeroSection() {
     >
       <div className="absolute inset-0 -z-10" aria-hidden="true">
         <div
-          className="absolute h-40 w-40 rounded-[2rem] bg-primary opacity-70 shadow-brutal transition-all duration-500 ease-out"
+          className="absolute h-40 w-40 rounded-full border-4 border-foreground bg-chart-4 opacity-80 shadow-brutal transition-all duration-500 ease-out"
           style={{
             top: `${10 + pointer.y * 8}%`,
             left: `${5 + pointer.x * 8}%`,
@@ -57,20 +57,20 @@ export function HeroSection() {
           }}
         />
         <div
-          className="absolute h-32 w-32 rounded-[2rem] bg-secondary opacity-60 shadow-brutal transition-all duration-500"
+          className="absolute h-32 w-32 rounded-[2rem] border-4 border-foreground bg-secondary opacity-70 shadow-brutal transition-all duration-500"
           style={{
             top: `${30 - pointer.y * 6}%`,
             right: `${12 - pointer.x * 8}%`,
             transform: `rotate(${(pointer.x - 0.5) * -14}deg)`,
           }}
         />
-        <div className="absolute bottom-28 left-1/4 h-48 w-48 animate-morphing rounded-[2rem] bg-accent opacity-40 shadow-brutal" />
-        <div className="absolute bottom-16 right-10 h-36 w-36 rotate-45 rounded-[2rem] bg-chart-4 opacity-40 shadow-brutal transition-transform duration-500 hover:scale-110" />
+        <div className="absolute bottom-28 left-1/4 h-48 w-48 animate-morphing rounded-[2rem] border-4 border-foreground bg-primary opacity-50 shadow-brutal" />
+        <div className="absolute bottom-16 right-10 h-36 w-36 animate-float rounded-full border-4 border-foreground bg-accent opacity-60 shadow-brutal transition-transform duration-500 hover:scale-110" />
 
         {SPARKLES.map((sparkle, index) => (
           <div
             key={index}
-            className="absolute h-3 w-3 animate-ping rounded-full bg-primary shadow-brutal"
+            className="absolute h-3 w-3 animate-ping rounded-full bg-accent"
             style={{
               top: sparkle.top,
               left: sparkle.left,
@@ -84,16 +84,16 @@ export function HeroSection() {
       <Card className="group relative w-full max-w-6xl overflow-hidden rounded-[2rem] border-4 border-foreground bg-card p-8 shadow-brutal transition-all duration-500 hover:shadow-xl md:p-16 neo-hover">
         <div
           aria-hidden="true"
-          className="absolute right-0 top-0 h-32 w-32 rounded-bl-[2rem] bg-primary shadow-brutal transition-transform duration-500 group-hover:scale-110"
+          className="absolute right-0 top-0 h-32 w-32 rounded-bl-[4rem] border-b-4 border-l-4 border-foreground bg-chart-4 transition-transform duration-500 group-hover:scale-110"
         />
         <div
           aria-hidden="true"
-          className="absolute bottom-0 left-0 h-28 w-28 rounded-tr-[2rem] bg-secondary shadow-brutal transition-transform duration-500 group-hover:scale-110"
+          className="absolute bottom-0 left-0 h-28 w-28 rounded-tr-[4rem] border-r-4 border-t-4 border-foreground bg-chart-5 transition-transform duration-500 group-hover:scale-110"
         />
 
         <div className="relative z-10 flex flex-col items-center gap-14 lg:flex-row">
           <div className="flex-1 text-center lg:text-left">
-            <div className="mb-8 flex flex-wrap justify-center gap-4 lg:justify-start">
+            <div className="animate-rise mb-8 flex flex-wrap justify-center gap-4 lg:justify-start">
               <div className="inline-flex items-center rounded-[2rem] border-4 border-foreground bg-muted px-6 py-3 text-sm font-bold text-muted-foreground shadow-brutal transition-transform duration-500 hover:scale-105">
                 <MapPin className="mr-2 h-5 w-5 text-primary" aria-hidden="true" />
                 {hero.location}
@@ -104,13 +104,16 @@ export function HeroSection() {
               </div>
             </div>
 
-            <h1 className="mb-6 grid text-5xl leading-[1.05] font-black tracking-tight text-foreground sm:text-6xl md:text-7xl xl:text-8xl">
+            <h1
+              className="animate-rise mb-6 grid text-5xl leading-[1.05] font-black tracking-tight text-foreground sm:text-6xl md:text-7xl xl:text-8xl"
+              style={{ animationDelay: "80ms" }}
+            >
               <span className="invisible col-start-1 row-start-1" aria-hidden="true">
                 {hero.name}|
               </span>
               <span
                 aria-hidden="true"
-                className="col-start-1 row-start-1 bg-gradient-to-r from-primary via-secondary to-primary bg-clip-text text-transparent"
+                className="col-start-1 row-start-1 bg-gradient-to-r from-primary via-secondary to-accent bg-clip-text text-transparent"
               >
                 {typedName}
                 <span className="animate-pulse text-accent">|</span>
@@ -118,19 +121,46 @@ export function HeroSection() {
               <span className="sr-only">{hero.name}</span>
             </h1>
 
-            <h2 className="mb-4 text-2xl font-black text-foreground md:text-3xl">{hero.title}</h2>
+            <h2
+              className="animate-rise mb-4 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-xl font-black text-primary md:text-2xl lg:justify-start"
+              style={{ animationDelay: "160ms" }}
+            >
+              {hero.roles.map((role, index) => (
+                <span key={role} className="inline-flex items-center gap-3 whitespace-nowrap">
+                  <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
+                    {role}
+                  </span>
+                  {index < hero.roles.length - 1 && (
+                    <span className="text-secondary" aria-hidden="true">
+                      |
+                    </span>
+                  )}
+                </span>
+              ))}
+            </h2>
 
-            <p className="mb-6 font-serif text-lg italic text-accent md:text-xl">{hero.tagline}</p>
+            <p
+              className="animate-rise mb-6 font-serif text-lg italic text-accent md:text-xl"
+              style={{ animationDelay: "220ms" }}
+            >
+              {hero.tagline}
+            </p>
 
-            <p className="mb-10 max-w-2xl text-lg leading-relaxed font-medium text-muted-foreground md:text-xl">
+            <p
+              className="animate-rise mx-auto mb-10 max-w-2xl text-lg leading-relaxed font-medium text-muted-foreground md:text-xl lg:mx-0"
+              style={{ animationDelay: "280ms" }}
+            >
               {hero.description}
             </p>
 
-            <div className="mb-10 flex flex-wrap justify-center gap-6 lg:justify-start">
+            <div
+              className="animate-rise mb-10 flex flex-wrap justify-center gap-5 lg:justify-start"
+              style={{ animationDelay: "360ms" }}
+            >
               <Button
                 asChild
                 size="lg"
-                className="rounded-[2rem] border-4 border-foreground bg-primary px-9 py-6 text-base font-black text-primary-foreground shadow-brutal transition-all duration-500 hover:-rotate-2 hover:scale-105 hover:bg-primary/90 hover:shadow-xl"
+                className="rounded-[2rem] border-4 border-foreground bg-primary px-9 py-6 text-base font-black text-primary-foreground shadow-brutal transition-all duration-500 hover:-translate-y-1 hover:-rotate-1 hover:bg-primary/90 hover:shadow-xl"
               >
                 <a href={`mailto:${hero.email}`}>
                   <Sparkles className="mr-3 h-5 w-5" aria-hidden="true" />
@@ -142,26 +172,29 @@ export function HeroSection() {
                 onClick={scrollToProjects}
                 variant="outline"
                 size="lg"
-                className="rounded-[2rem] border-4 border-foreground bg-background px-9 py-6 text-base font-black text-foreground shadow-brutal transition-all duration-500 hover:rotate-2 hover:scale-105 hover:bg-foreground hover:text-background hover:shadow-xl"
+                className="rounded-[2rem] border-4 border-foreground bg-secondary px-9 py-6 text-base font-black text-secondary-foreground shadow-brutal transition-all duration-500 hover:-translate-y-1 hover:rotate-1 hover:bg-secondary/90 hover:text-secondary-foreground hover:shadow-xl"
               >
                 {ui.buttons.viewProjects}
               </Button>
             </div>
 
-            <div className="flex justify-center lg:justify-start">
+            <div
+              className="animate-rise flex justify-center lg:justify-start"
+              style={{ animationDelay: "440ms" }}
+            >
               <SocialIconLinks />
             </div>
           </div>
 
-          <div className="relative group/monogram">
+          <div className="group/monogram animate-rise relative" style={{ animationDelay: "240ms" }}>
             <div className="relative h-72 w-72 md:h-[24rem] md:w-[24rem]">
               <div
                 aria-hidden="true"
-                className="absolute inset-0 rotate-3 rounded-[2rem] bg-primary shadow-brutal transition-transform duration-500 group-hover/monogram:scale-105"
+                className="absolute inset-0 rotate-3 rounded-[2.5rem] border-4 border-foreground bg-primary shadow-brutal transition-transform duration-500 group-hover/monogram:scale-105"
               />
               <div
                 aria-hidden="true"
-                className="absolute inset-3 -rotate-2 rounded-[2rem] bg-secondary shadow-brutal transition-transform duration-500 group-hover/monogram:scale-105"
+                className="absolute inset-3 -rotate-2 rounded-[2.25rem] border-4 border-foreground bg-accent transition-transform duration-500 group-hover/monogram:scale-105"
               />
               <div className="absolute inset-6 overflow-hidden rounded-[2rem] border-4 border-foreground bg-card shadow-brutal transition-transform duration-500 group-hover/monogram:scale-105">
                 <img
@@ -175,11 +208,15 @@ export function HeroSection() {
 
               <div
                 aria-hidden="true"
-                className="absolute -right-6 -top-6 h-16 w-16 rotate-12 rounded-[2rem] border-4 border-foreground bg-accent shadow-brutal transition-transform duration-500 group-hover/monogram:rotate-45"
+                className="absolute -right-5 -top-5 h-16 w-16 animate-float rounded-full border-4 border-foreground bg-chart-4 shadow-brutal"
               />
               <div
                 aria-hidden="true"
-                className="absolute -bottom-6 -left-6 h-14 w-14 -rotate-12 rounded-[2rem] border-4 border-foreground bg-chart-4 shadow-brutal transition-transform duration-500 group-hover/monogram:-rotate-45"
+                className="absolute -right-8 bottom-16 h-7 w-7 rounded-full border-4 border-foreground bg-accent"
+              />
+              <div
+                aria-hidden="true"
+                className="absolute -bottom-5 -left-5 h-12 w-12 animate-float rounded-full border-4 border-foreground bg-secondary shadow-brutal [animation-delay:1.5s]"
               />
             </div>
           </div>

@@ -95,47 +95,48 @@
 }
 
 :root {
-  --background: oklch(0.9862 0.0068 247.8939);
-  --foreground: oklch(0.2478 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.2478 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.2478 0 0);
-  --primary: oklch(0.6187 0.1063 207.9675);
-  --primary-foreground: oklch(1 0 0);
-  --secondary: oklch(0.8148 0.0819 225.7537);
-  --secondary-foreground: oklch(1 0 0);
-  --muted: oklch(0.8822 0.0629 165.0609);
-  --muted-foreground: oklch(0.2478 0 0);
-  --accent: oklch(0.6131 0.212 256.3304);
-  --accent-foreground: oklch(1 0 0);
-  --destructive: oklch(0.652 0.234 26.6909);
+  color-scheme: light;
+  --background: oklch(0.977 0.012 88);
+  --foreground: oklch(0.22 0.025 255);
+  --card: oklch(0.995 0.005 88);
+  --card-foreground: oklch(0.22 0.025 255);
+  --popover: oklch(0.995 0.005 88);
+  --popover-foreground: oklch(0.22 0.025 255);
+  --primary: oklch(0.6 0.105 195);
+  --primary-foreground: oklch(0.18 0.025 255);
+  --secondary: oklch(0.64 0.13 238);
+  --secondary-foreground: oklch(0.18 0.025 255);
+  --muted: oklch(0.945 0.028 200);
+  --muted-foreground: oklch(0.4 0.025 250);
+  --accent: oklch(0.47 0.19 264);
+  --accent-foreground: oklch(0.99 0.005 88);
+  --destructive: oklch(0.58 0.22 27);
   --destructive-foreground: oklch(1 0 0);
-  --border: oklch(0.8717 0.0093 258.3382);
-  --input: oklch(1 0 0);
-  --ring: oklch(0.6187 0.1063 207.9675);
-  --chart-1: oklch(0.6187 0.1063 207.9675);
-  --chart-2: oklch(0.8148 0.0819 225.7537);
-  --chart-3: oklch(0.6131 0.212 256.3304);
-  --chart-4: oklch(0.8562 0.0489 219.6543);
-  --chart-5: oklch(0.6746 0.1414 261.338);
-  --sidebar: oklch(1 0 0);
-  --sidebar-foreground: oklch(0.2478 0 0);
-  --sidebar-primary: oklch(0.6187 0.1063 207.9675);
-  --sidebar-primary-foreground: oklch(1 0 0);
-  --sidebar-accent: oklch(0.6131 0.212 256.3304);
-  --sidebar-accent-foreground: oklch(1 0 0);
-  --sidebar-border: oklch(0.8717 0.0093 258.3382);
-  --sidebar-ring: oklch(0.6187 0.1063 207.9675);
+  --border: oklch(0.87 0.015 230);
+  --input: oklch(0.995 0.005 88);
+  --ring: oklch(0.6 0.105 195);
+  --chart-1: oklch(0.6 0.105 195);
+  --chart-2: oklch(0.64 0.13 238);
+  --chart-3: oklch(0.47 0.19 264);
+  --chart-4: oklch(0.85 0.1 200);
+  --chart-5: oklch(0.84 0.08 235);
+  --sidebar: oklch(0.995 0.005 88);
+  --sidebar-foreground: oklch(0.22 0.025 255);
+  --sidebar-primary: oklch(0.6 0.105 195);
+  --sidebar-primary-foreground: oklch(0.18 0.025 255);
+  --sidebar-accent: oklch(0.47 0.19 264);
+  --sidebar-accent-foreground: oklch(0.99 0.005 88);
+  --sidebar-border: oklch(0.87 0.015 230);
+  --sidebar-ring: oklch(0.6 0.105 195);
   --radius: 1.125rem;
-  --shadow-2xs: 2px 2px 3.5px 2px oklch(0 0 0);
-  --shadow-xs: 2px 2px 3.5px 2px oklch(0 0 0);
-  --shadow-sm: 2px 2px 3.5px 2px oklch(0 0 0), 2px 1px 2px 1px oklch(0 0 0);
-  --shadow: 2px 2px 3.5px 2px oklch(0 0 0), 2px 1px 2px 1px oklch(0 0 0);
-  --shadow-md: 2px 2px 3.5px 2px oklch(0 0 0), 2px 2px 4px 1px oklch(0 0 0);
-  --shadow-lg: 2px 2px 3.5px 2px oklch(0 0 0), 2px 4px 6px 1px oklch(0 0 0);
-  --shadow-xl: 2px 2px 3.5px 2px oklch(0 0 0), 2px 8px 10px 1px oklch(0 0 0);
-  --shadow-2xl: 2px 2px 3.5px 2px oklch(0 0 0);
+  --shadow-2xs: 2px 2px 0 0 var(--foreground);
+  --shadow-xs: 2px 2px 0 0 var(--foreground);
+  --shadow-sm: 3px 3px 0 0 var(--foreground);
+  --shadow: 3px 3px 0 0 var(--foreground);
+  --shadow-md: 4px 4px 0 0 var(--foreground);
+  --shadow-lg: 5px 5px 0 0 var(--foreground);
+  --shadow-xl: 8px 8px 0 0 var(--foreground);
+  --shadow-2xl: 10px 10px 0 0 var(--foreground);
   --tracking-normal: 0.025rem;
   --spacing: 0.25rem;
 }
@@ -255,6 +256,33 @@
   }
   80% {
     transform: translate(2px, -2px);
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(1.5rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Entrance animation; stagger with an inline animation-delay. */
+.animate-rise {
+  animation: rise 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Sections ease in as they scroll into view, where the browser supports it. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    main > section:not(#home) > div:not([aria-hidden]) {
+      animation: rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0px entry 260px;
+    }
   }
 }
 

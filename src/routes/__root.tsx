@@ -88,8 +88,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       { name: "author", content: "Nitin Singh" },
       { name: "application-name", content: "Nitin Singh — Portfolio" },
-      { name: "theme-color", content: "#0a0c12" },
-      { name: "color-scheme", content: "dark" },
+      { name: "theme-color", content: "#faf7ef" },
+      { name: "color-scheme", content: "light" },
       { property: "og:title", content: "Nitin Singh — Portfolio" },
       {
         property: "og:description",
@@ -121,7 +121,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
 function RootShell({ children }: { children: ReactNode }) {
   return (
-    <html lang="en" className="dark bg-background">
+    <html lang="en" className="bg-background">
       <head>
         <HeadContent />
       </head>

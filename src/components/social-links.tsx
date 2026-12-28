@@ -85,7 +85,7 @@ export function SocialIconLinks({ size = "md" }: { size?: keyof typeof iconSizes
               target={href.startsWith("mailto:") ? undefined : "_blank"}
               rel={href.startsWith("mailto:") ? undefined : "noopener noreferrer"}
               aria-label={label}
-              className={`inline-flex items-center justify-center border-foreground bg-card text-foreground shadow-brutal transition-all duration-300 hover:-rotate-3 hover:border-primary hover:bg-muted hover:text-primary ${styles.item}`}
+              className={`inline-flex items-center justify-center border-foreground bg-card text-foreground shadow-brutal transition-all duration-300 hover:-translate-y-1 hover:-rotate-3 hover:bg-chart-4 hover:shadow-xl ${styles.item}`}
             >
               <Icon className={styles.icon} aria-hidden="true" />
             </a>
