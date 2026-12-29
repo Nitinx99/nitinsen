@@ -10,6 +10,7 @@ import { HeroSection } from "@/components/hero-section";
 import { ProjectsSection } from "@/components/projects-section";
 import { SiteHeader } from "@/components/site-header";
 import { SkillsSection } from "@/components/skills-section";
+import { WelcomeIntro } from "@/components/welcome-intro";
 import { portfolioContent } from "@/lib/content";
 
 const { hero } = portfolioContent;
@@ -80,6 +81,17 @@ export const Route = createFileRoute("/")({
       { name: "twitter:title", content: siteTitle },
       { name: "twitter:description", content: siteDescription },
     ],
+    // Only the few letters the welcome screen shows are fetched, so these stay tiny.
+    links: [
+      {
+        rel: "stylesheet",
+        href: `https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi&display=swap&text=${encodeURIComponent(portfolioContent.welcome.primary)}`,
+      },
+      {
+        rel: "stylesheet",
+        href: `https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&display=swap&text=${encodeURIComponent(portfolioContent.welcome.secondary)}`,
+      },
+    ],
     scripts: [{ type: "application/ld+json", children: JSON.stringify(personSchema) }],
   }),
   component: Index,
@@ -88,6 +100,7 @@ export const Route = createFileRoute("/")({
 function Index() {
   return (
     <>
+      <WelcomeIntro />
       <SiteHeader />
       <main className="min-h-screen">
         <HeroSection />

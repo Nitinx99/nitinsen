@@ -15,6 +15,10 @@ import cakeBakery from "@/assets/cake-bakery.jpg.asset.json";
  */
 
 export const portfolioContent = {
+  welcome: {
+    primary: "राम राम",
+    secondary: "BONJOUR",
+  },
   hero: {
     name: "Nitin Singh",
     headline: "Final-Year BE Information Technology Student",
