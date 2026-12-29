@@ -5,6 +5,7 @@ import { GraduationCap, MapPin, Sparkles } from "lucide-react";
 import { portfolioContent } from "@/lib/content";
 import portrait from "@/assets/nitin-fila-portrait.jpg.asset.json";
 import { SocialIconLinks } from "@/components/social-links";
+import { HeroGreeting } from "@/components/hero-greeting";
 
 const SPARKLES = [
   { top: "12%", left: "9%", delay: "0s", duration: "4s" },
@@ -102,6 +103,13 @@ export function HeroSection() {
                 <GraduationCap className="mr-2 h-5 w-5 text-accent" aria-hidden="true" />
                 Final-Year BE IT · GTU
               </div>
+            </div>
+
+            <div
+              className="animate-rise mb-5 flex justify-center lg:justify-start"
+              style={{ animationDelay: "40ms" }}
+            >
+              <HeroGreeting />
             </div>
 
             <h1

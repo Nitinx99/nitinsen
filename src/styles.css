@@ -472,3 +472,28 @@ html {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Hero greeting: each language fades in, holds about two seconds, fades out. */
+@keyframes greeting-cycle {
+  0% {
+    opacity: 0;
+    transform: translateY(0.4rem);
+  }
+  12%,
+  88% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-0.4rem);
+  }
+}
+.greeting-cycle {
+  animation: greeting-cycle 2.6s ease-in-out both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .greeting-cycle {
+    animation: none;
+  }
+}

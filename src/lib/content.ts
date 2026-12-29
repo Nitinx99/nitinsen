@@ -24,6 +24,18 @@ export const portfolioContent = {
     headline: "Final-Year BE Information Technology Student",
     title: "Aspiring AI & Data Science Developer",
     roles: ["Data Science", "AI/ML Developer", "Generative AI"],
+    greetings: [
+      { lang: "en", language: "English", text: "Hello!" },
+      { lang: "de", language: "German", text: "Hallo!" },
+      { lang: "ru", language: "Russian", text: "Привет!" },
+      { lang: "hi", language: "Hindi", text: "नमस्ते!" },
+      { lang: "gu", language: "Gujarati", text: "નમસ્તે!" },
+      { lang: "ja", language: "Japanese", text: "こんにちは!" },
+      { lang: "fr", language: "French", text: "Bonjour!" },
+      { lang: "es", language: "Spanish", text: "¡Hola!" },
+      { lang: "ko", language: "Korean", text: "안녕하세요!" },
+      { lang: "zh-Hans", language: "Chinese", text: "你好!" },
+    ],
     tagline: "Learning in public, building with purpose.",
     description:
       "I'm a final-year IT engineering student at Gujarat Technological University who spends most of his time exploring artificial intelligence, machine learning, data science and generative AI — and turning what I learn into practical, real-world applications.",
