@@ -280,7 +280,8 @@
 /* Sections ease in as they scroll into view, where the browser supports it. */
 @media (prefers-reduced-motion: no-preference) {
   @supports (animation-timeline: view()) {
-    main > section:not(#home) > div:not([aria-hidden]) {
+    main > section:not(#home) > div:not([aria-hidden]),
+    .timeline-item {
       animation: rise linear both;
       animation-timeline: view();
       animation-range: entry 0px entry 260px;

@@ -1,5 +1,5 @@
 import { Card } from "@/components/ui/card";
-import { Award, GraduationCap, School } from "lucide-react";
+import { Award, GraduationCap, Landmark, School } from "lucide-react";
 import { portfolioContent } from "@/lib/content";
 
 const educationIcons = {
@@ -42,7 +42,7 @@ export function EducationSection() {
             {education.list.map((item, index) => {
               const Icon = educationIcons[item.icon];
               return (
-                <li key={item.id} className="relative md:grid md:grid-cols-2 md:gap-12">
+                <li key={item.id} className="timeline-item relative md:grid md:grid-cols-2 md:gap-12">
                   <span
                     aria-hidden="true"
                     className="absolute left-4 top-9 z-10 h-6 w-6 -translate-x-1/2 rounded-full border-4 border-foreground bg-primary shadow-brutal md:left-1/2"
@@ -68,8 +68,9 @@ export function EducationSection() {
                       <h3 className="text-balance text-xl leading-snug font-black text-foreground md:text-2xl">
                         {item.degree}
                       </h3>
-                      <p className="text-sm leading-relaxed font-bold text-primary">
-                        {item.institution}
+                      <p className="flex items-start gap-2 text-base leading-snug font-black text-primary md:text-lg">
+                        <Landmark className="mt-0.5 h-5 w-5 shrink-0" aria-hidden="true" />
+                        <span className="min-w-0">{item.institution}</span>
                       </p>
 
                       <span className="w-fit rounded-[1rem] border-2 border-foreground bg-muted px-3 py-1 text-sm font-bold text-muted-foreground">
