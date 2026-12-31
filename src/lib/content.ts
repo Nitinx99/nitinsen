@@ -1,13 +1,13 @@
-import credrisk from "@/assets/credrisk.png.asset.json";
-import iplPrediction from "@/assets/ipl-prediction.png.asset.json";
-import shivMedical from "@/assets/shiv-medical.png.asset.json";
-import studentManagement from "@/assets/student-management.png.asset.json";
-import aspirelyAi from "@/assets/aspirely-ai.png.asset.json";
-import atvcTeam from "@/assets/atvc-team.jpg.asset.json";
-import atvcStage from "@/assets/atvc-stage.jpg.asset.json";
-import designEngineering from "@/assets/design-engineering.jpg.asset.json";
-import dramaKaleshi from "@/assets/drama-kaleshi.jpg.asset.json";
-import cakeBakery from "@/assets/cake-bakery.jpg.asset.json";
+import credrisk from "@/assets/credrisk.png";
+import iplPrediction from "@/assets/ipl-prediction.png";
+import shivMedical from "@/assets/shiv-medical.png";
+import studentManagement from "@/assets/student-management.png";
+import aspirelyAi from "@/assets/aspirely-ai.png";
+import atvcTeam from "@/assets/atvc-team.jpg";
+import atvcStage from "@/assets/atvc-stage.jpg";
+import designEngineering from "@/assets/design-engineering.jpg";
+import dramaKaleshi from "@/assets/drama-kaleshi.jpg";
+import cakeBakery from "@/assets/cake-bakery.jpg";
 
 /**
  * Single source of truth for everything the portfolio displays.
@@ -329,7 +329,7 @@ export const portfolioContent = {
         title: "CredRisk — Credit Risk Prediction",
         description:
           "Machine learning based credit risk assessment dashboard. Scores applicants, estimates default risk, and visualises the factors driving each prediction.",
-        image: credrisk.url,
+        image: credrisk,
         tech: ["Python", "Scikit-learn", "Pandas", "Matplotlib"],
         github: null, // TODO: placeholder — add the repository URL
         live: null, // TODO: placeholder — add the live demo URL
@@ -341,7 +341,7 @@ export const portfolioContent = {
         title: "IPL Match Prediction",
         description:
           "Match outcome prediction built on historical IPL data from 2008 to 2025, served through a React dashboard with team comparisons and model insights.",
-        image: iplPrediction.url,
+        image: iplPrediction,
         tech: ["Python", "Scikit-learn", "Pandas", "React"],
         github: null, // TODO: placeholder — add the repository URL
         live: null, // TODO: placeholder — add the live demo URL
@@ -353,7 +353,7 @@ export const portfolioContent = {
         title: "Shiv Medical — Medical Store Management",
         description:
           "Pharmacy inventory management system covering stock levels, product records, billing and authentication, built with PHP and MySQL with a Supabase integration.",
-        image: shivMedical.url,
+        image: shivMedical,
         tech: ["PHP", "MySQL", "Supabase", "Authentication"],
         github: null, // TODO: placeholder — add the repository URL
         live: null, // TODO: placeholder — add the live demo URL
@@ -365,7 +365,7 @@ export const portfolioContent = {
         title: "Advanced Student Management System",
         description:
           "Python CRUD application for managing student records and grades, with CSV and JSON import/export so data stays portable and easy to inspect.",
-        image: studentManagement.url,
+        image: studentManagement,
         tech: ["Python", "CRUD", "CSV", "JSON"],
         github: null, // TODO: placeholder — add the repository URL
         live: null, // TODO: placeholder — add the live demo URL
@@ -377,7 +377,7 @@ export const portfolioContent = {
         title: "Aspirely AI — Career Advisor",
         description:
           "A concept for an AI powered career advisor that explores personalised career recommendations from a student's skills, interests and goals.",
-        image: aspirelyAi.url,
+        image: aspirelyAi,
         tech: ["Generative AI", "LLM APIs", "Prompt Engineering"],
         github: null, // TODO: placeholder — add the repository URL
         live: null, // TODO: placeholder — add the live demo URL
@@ -401,12 +401,12 @@ export const portfolioContent = {
       tags: ["Team Veriton", "All India Rank 2", "Runner-up"],
       images: [
         {
-          src: atvcTeam.url,
+          src: atvcTeam,
           alt: "Team Veriton standing on the grounds at night with the ATVC runner-up trophy and individual trophies",
           position: "center",
         },
         {
-          src: atvcStage.url,
+          src: atvcStage,
           alt: "Team Veriton on stage receiving the runner-up trophy and certificates at the ATVC awards ceremony",
           position: "center",
         },
@@ -422,7 +422,7 @@ export const portfolioContent = {
           "First place out of more than 300 teams in the college-wide Design Engineering competition, with the whole team taking home winners' medals.",
         tags: ["300+ teams", "College-wide"],
         image: {
-          src: designEngineering.url,
+          src: designEngineering,
           alt: "Five team members in white shirts wearing their winning medals after the Design Engineering competition",
           position: "top",
         },
@@ -436,7 +436,7 @@ export const portfolioContent = {
           "Performed with Team Kaleshi and won first prize in the drama competition, judged the best act across the entire college.",
         tags: ["Team Kaleshi", "College-wide"],
         image: {
-          src: dramaKaleshi.url,
+          src: dramaKaleshi,
           alt: "Team Kaleshi posing outside the college building with their drama trophy and certificate",
           position: "center",
         },
@@ -450,7 +450,7 @@ export const portfolioContent = {
           "Our cake bakery stall — the bakes, the menu and the table display — took first prize in the college-wide cake bakery competition.",
         tags: ["Bakery stall", "College-wide"],
         image: {
-          src: cakeBakery.url,
+          src: cakeBakery,
           alt: "Team standing behind the cake bakery stall with cakes in display boxes and a printed banner",
           position: "center",
         },

@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { GraduationCap, MapPin, Sparkles } from "lucide-react";
 import { portfolioContent } from "@/lib/content";
-import portrait from "@/assets/nitin-fila-portrait.jpg.asset.json";
+import portrait from "@/assets/nitin-fila-portrait.jpg";
 import { SocialIconLinks } from "@/components/social-links";
 import { HeroGreeting } from "@/components/hero-greeting";
 
@@ -206,7 +206,7 @@ export function HeroSection() {
               />
               <div className="absolute inset-6 overflow-hidden rounded-[2rem] border-4 border-foreground bg-card shadow-brutal transition-transform duration-500 group-hover/monogram:scale-105">
                 <img
-                  src={portrait.url}
+                  src={portrait}
                   alt={`Portrait of ${hero.name}`}
                   width={852}
                   height={1566}

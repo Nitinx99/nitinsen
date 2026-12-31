@@ -32,4 +32,4 @@ use the editor.
 ## Project rules
 
 - All portfolio copy, links and image references live in `src/lib/content.ts`; section components only render it. Why: one place to edit content.
-- Images are Lovable CDN asset pointers in `src/assets/*.asset.json`, imported where used. Why: keeps binaries out of the repo.
+- Images are real files in `src/assets/`, imported where used (never `/__l5e/` asset-pointer URLs; the leftover `*.asset.json` files are unused). Why: the site is also deployed outside Lovable (Vercel), where pointer URLs 404.
